@@ -268,6 +268,18 @@ Issues and pull requests are welcome. If you add a DEX, include a test in `src/d
 - [Yellowstone gRPC source (rpcpool/yellowstone-grpc)](https://github.com/rpcpool/yellowstone-grpc)
 - [Raydium](https://raydium.io), [Meteora](https://www.meteora.ag), [Orca](https://www.orca.so), [PumpFun](https://pump.fun)
 
+## Related repositories
+
+More open-source tools from NoLimitNodes:
+
+- [yellowstone-grpc-typescript-client](https://github.com/no-limit-nodes/yellowstone-grpc-typescript-client): Yellowstone gRPC client in TypeScript with filters, keepalive and reconnects
+- [solana-programs-data-streaming-reference](https://github.com/no-limit-nodes/solana-programs-data-streaming-reference): Solana streaming gRPC clients in seven languages
+- [every-solana-program-decoded](https://github.com/no-limit-nodes/every-solana-program-decoded): Instruction and event reference for 37 Solana programs
+- [hyperpipes-consumers](https://github.com/no-limit-nodes/hyperpipes-consumers): Read decoded Solana events from Kafka, Redpanda, Redis, NATS and ClickHouse
+- [solana-mev-data-reference](https://github.com/no-limit-nodes/solana-mev-data-reference): Definitions and a JSON Schema for Solana MEV, arbitrage and DEX data
+
+See [all NoLimitNodes repositories](https://github.com/no-limit-nodes).
+
 ---
 
 <p align="center">
